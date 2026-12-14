@@ -593,8 +593,8 @@ window.DATA={
 "price": 0,
 "on": true,
 "name": {
-"en": "Licensed, experienced guide",
-"ar": "مرشد سياحي مرخص"
+"en": "Licensed, experienced guide (price depends on the language)",
+"ar": "مرشد سياحي مرخص (السعر حسب اللغة)"
 }
 },
 {
