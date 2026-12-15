@@ -59,15 +59,6 @@ window.DATA={
 "it": "Berlina",
 "ru": "Седан"
 },
-"note": {
-"en": "One way",
-"ar": "ذهاب فقط",
-"fr": "Aller simple",
-"de": "Nur Hinfahrt",
-"es": "Solo ida",
-"it": "Solo andata",
-"ru": "В одну сторону"
-},
 "items": [
 {
 "id": "s1",
@@ -174,13 +165,13 @@ window.DATA={
 "ru": "Expander"
 },
 "note": {
-"en": "Round trip",
-"ar": "ذهاب وعودة",
-"fr": "Aller-retour",
-"de": "Hin- und Rückfahrt",
-"es": "Ida y vuelta",
-"it": "Andata e ritorno",
-"ru": "Туда и обратно"
+"en": "One way only, and a return trip is available at the same price as the outbound trip.",
+"ar": "ذهاب فقط، وتوجد عودة بنفس سعر الذهاب.",
+"fr": "Aller simple ; le retour est possible au même prix que l'aller.",
+"de": "Nur Hinfahrt; die Rückfahrt ist zum gleichen Preis wie die Hinfahrt möglich.",
+"es": "Solo ida; también hay vuelta al mismo precio que la ida.",
+"it": "Solo andata; il ritorno è disponibile allo stesso prezzo dell'andata.",
+"ru": "Только в одну сторону; обратный путь возможен по той же цене, что и поездка туда."
 },
 "items": [
 {
@@ -236,13 +227,13 @@ window.DATA={
 "ru": "Hiace"
 },
 "note": {
-"en": "Round trip",
-"ar": "ذهاب وعودة",
-"fr": "Aller-retour",
-"de": "Hin- und Rückfahrt",
-"es": "Ida y vuelta",
-"it": "Andata e ritorno",
-"ru": "Туда и обратно"
+"en": "One way only, and a return trip is available at the same price as the outbound trip.",
+"ar": "ذهاب فقط، وتوجد عودة بنفس سعر الذهاب.",
+"fr": "Aller simple ; le retour est possible au même prix que l'aller.",
+"de": "Nur Hinfahrt; die Rückfahrt ist zum gleichen Preis wie die Hinfahrt möglich.",
+"es": "Solo ida; también hay vuelta al mismo precio que la ida.",
+"it": "Solo andata; il ritorno è disponibile allo stesso prezzo dell'andata.",
+"ru": "Только в одну сторону; обратный путь возможен по той же цене, что и поездка туда."
 },
 "items": [
 {
@@ -327,11 +318,11 @@ window.DATA={
 "img": "",
 "title": {
 "en": "Dahshur, Saqqara & Memphis",
-"ar": "دهشور وسقارة ومنف"
+"ar": "دهشور وسقارة وممفيس"
 },
 "desc": {
 "en": "The Red and Bent Pyramids, the Step Pyramid at Saqqara and ancient Memphis in one private day.",
-"ar": "الهرم الأحمر والمنحني وهرم زوسر المدرج بسقارة ومدينة منف القديمة في يوم خاص واحد."
+"ar": "الهرم الأحمر والمنحني وهرم زوسر المدرج بسقارة ومدينة ممفيس القديمة في يوم خاص واحد."
 },
 "hl": {
 "en": [
@@ -342,7 +333,7 @@ window.DATA={
 "ar": [
 "الهرم الأحمر والهرم المنحني",
 "هرم زوسر المدرج في سقارة",
-"المتحف المفتوح بمدينة منف"
+"المتحف المفتوح بمدينة ممفيس"
 ]
 }
 },
@@ -393,14 +384,14 @@ window.DATA={
 "en": [
 "Qaitbay Citadel on the sea",
 "The Library of Alexandria",
-"Roman sites and the Mediterranean shore",
-"Pompey's Pillar and Kom El Shoqafa Catacombs"
+"Pompey's Pillar",
+"Kom El Shoqafa Catacombs"
 ],
 "ar": [
 "قلعة قايتباي على البحر",
 "مكتبة الإسكندرية",
-"آثار رومانية وساحل المتوسط",
-"عمود السواري ومقابر كوم الشقافة"
+"عمود السواري",
+"مقابر كوم الشقافة"
 ]
 }
 },
@@ -595,11 +586,12 @@ window.DATA={
 "name": {
 "en": "Licensed, experienced guide (price depends on the language)",
 "ar": "مرشد سياحي مرخص (السعر حسب اللغة)"
-}
+},
+"day": true
 },
 {
 "id": "camel",
-"price": 10,
+"price": 20,
 "on": true,
 "cats": [
 "pyr"

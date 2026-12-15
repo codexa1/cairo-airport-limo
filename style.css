@@ -160,3 +160,4 @@ body.ar .mq span{text-transform:none;animation-name:mqr}
 .gp li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--bd)}
 .gp li b{color:var(--g2);white-space:nowrap}.mo{margin:26px 0 14px;color:var(--mu)}
 @media(max-width:600px){input,select,textarea{font-size:16px}.btn{min-height:44px}.fm .two{grid-template-columns:1fr!important}.gp li{flex-direction:column;gap:2px}}
+.cur{display:none}
