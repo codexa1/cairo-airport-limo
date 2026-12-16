@@ -636,5 +636,5 @@ window.DATA={
 "t": "The best way to see Cairo without stress."
 }
 ],
-"fb": "https://www.facebook.com/"
+"fb": "https://www.facebook.com/share/1E4ZbLsUvA/"
 };

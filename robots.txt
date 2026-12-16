@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Sitemap: https://codexa1.github.io/cairo-airport-limo/sitemap.xml
+Sitemap: https://cairolimo-airport.com/sitemap.xml
